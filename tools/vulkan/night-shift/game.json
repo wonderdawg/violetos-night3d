@@ -1,0 +1,78 @@
+{
+  "name": "Night Shift 3D",
+  "id": "night3d",
+  "prepare": "prepare.py",
+  "assets": [
+    "CREDITS.txt",
+    "../game-kit/LICENSE-musl.txt"
+  ],
+  "caps": [
+    "caps: audio-out"
+  ],
+  "sources": [
+    "regions.c"
+  ],
+  "passes": [
+    "passes.c"
+  ],
+  "shaders": [
+    "actor.vert",
+    "actor.frag",
+    "things.frag",
+    "tiles.vert",
+    "base.frag",
+    "torch.vert",
+    "torch.frag",
+    "limit.frag",
+    "quads.vert",
+    "quads.frag",
+    "rects.vert",
+    "room.frag",
+    "cast.frag",
+    "ink.frag",
+    "words.frag",
+    "discs.vert",
+    "shadow.frag",
+    "feet.frag",
+    "glow.frag",
+    "glare.frag",
+    "ring.frag",
+    "air.vert",
+    "air.frag"
+  ],
+  "large_arena": true,
+  "full_screen": true,
+  "game": [
+    "scene.c",
+    "torch.c",
+    "people.c"
+  ],
+  "host": [
+    "test.c",
+    "app_test.c"
+  ],
+  "phone": [
+    "app.c"
+  ],
+  "vendor": [
+    {
+      "files": [
+        "gen:sim.S",
+        "gen:art.S"
+      ],
+      "flags": []
+    },
+    {
+      "files": [
+        "bake.c"
+      ],
+      "flags": [
+        "-O3",
+        "-Wno-unused-function",
+        "-Wno-unused-variable",
+        "-Wno-unused-parameter",
+        "-Wno-sign-compare"
+      ]
+    }
+  ]
+}

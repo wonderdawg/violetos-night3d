@@ -1,0 +1,21 @@
+{
+  "game": "night-shift",
+  "package": "night3d",
+  "title": "Night Shift 3D",
+  "repository": "wonderdawg/violetos-night3d",
+  "tag": "v1.0.0",
+  "status": "phone-release",
+  "original_package": "night-shift",
+  "source_revision": "544bd8f33eadb3fa1442bc6d125c3098131b62c1",
+  "gpu_program_sha256": "f9767362a81f26bbc37a859890a505fab68e42325e4c164a4cdcb4e6ccd9cd31",
+  "phone_requires": "VioletOS 22 compatible GPU runtime and public games trust key",
+  "mac_eligible": false,
+  "content_rights": "Published with permission. The tools license does not cover the original game content.",
+  "artifact": {
+    "name": "night3d-aarch64.vbdl",
+    "bytes": 1114112,
+    "sha256": "87122ef7dd057a80e93935edae425d87448eef535bb2ba98523ee6d40846fbfd",
+    "executable_sha256": "be7088a284a4b8577339c7da75f6af3044ccf0de962bd50e0ec28084dc53d910",
+    "verified": "source recording, second capture, public GPU signature, decoder, AArch64 loader"
+  }
+}
